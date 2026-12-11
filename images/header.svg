@@ -12,10 +12,9 @@
     </marker>
     <style>
       text { font-family: Calibri, 'Segoe UI', Arial, sans-serif; font-variant-ligatures: none; }
-      .name { font-size: 54px; font-weight: 700; fill: #ffffff; }
-      .role { font-size: 26px; fill: #bbe1fa; }
-      .line { font-size: 19px; fill: #9fb3c8; }
-      .label { font-size: 16px; fill: #bbe1fa; text-anchor: middle; letter-spacing: 0.5px; }
+      .name { font-size: 60px; font-weight: 700; fill: #ffffff; }
+      .role { font-size: 30px; fill: #bbe1fa; }
+      .label { font-size: 21px; fill: #bbe1fa; text-anchor: middle; letter-spacing: 0.5px; }
       .icon { fill: none; stroke: #bbe1fa; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
       .flow { stroke: #3282b8; stroke-width: 2.5; marker-end: url(#arrow); }
     </style>
@@ -24,18 +23,17 @@
   <rect width="1200" height="220" rx="14" fill="url(#bg)"/>
 
   <!-- Text -->
-  <text class="name" x="60" y="98">Jens Bender</text>
-  <text class="role" x="62" y="138">Data Science · Machine Learning</text>
-  <text class="line" x="62" y="172">From raw data to deployed models and APIs</text>
+  <text class="name" x="60" y="103">Jens Bender</text>
+  <text class="role" x="63" y="157">Data Science · Machine Learning</text>
 
   <!-- Pipeline motif: data → model → API → app -->
-  <g transform="translate(644 0)">
+  <g transform="translate(636 -15)">
     <!-- Data: database cylinder -->
     <g transform="translate(40 110)">
       <ellipse class="icon" cx="0" cy="-26" rx="26" ry="9"/>
       <path class="icon" d="M-26 -26 V24 A26 9 0 0 0 26 24 V-26"/>
       <path class="icon" d="M-26 -1 A26 9 0 0 0 26 -1"/>
-      <text class="label" x="0" y="64">Data</text>
+      <text class="label" x="0" y="62">Data</text>
     </g>
     <line class="flow" x1="82" y1="110" x2="128" y2="110"/>
 
@@ -45,7 +43,7 @@
       <g fill="#1a1a2e" stroke="#bbe1fa" stroke-width="2.5"><circle cx="0" cy="-26" r="6"/><circle cx="-20" cy="0" r="6"/><circle cx="20" cy="0" r="6"/>
         <rect x="-35" y="21" width="10" height="10" rx="2"/><rect x="-15" y="21" width="10" height="10" rx="2"/>
         <rect x="5" y="21" width="10" height="10" rx="2"/><rect x="25" y="21" width="10" height="10" rx="2"/></g>
-      <text class="label" x="0" y="64">Model</text>
+      <text class="label" x="0" y="62">Model</text>
     </g>
     <line class="flow" x1="230" y1="110" x2="276" y2="110"/>
 
@@ -53,7 +51,7 @@
     <g transform="translate(320 110)">
       <rect class="icon" x="-30" y="-30" width="60" height="60" rx="10"/>
       <text x="0" y="9" text-anchor="middle" style="font-size: 28px; font-weight: 700; fill: #bbe1fa;">{ }</text>
-      <text class="label" x="0" y="64">API</text>
+      <text class="label" x="0" y="62">API</text>
     </g>
     <line class="flow" x1="366" y1="110" x2="412" y2="110"/>
 
@@ -65,7 +63,7 @@
       <rect class="icon" x="-22" y="-6" width="44" height="8" rx="2" stroke-width="2"/>
       <rect class="icon" x="-22" y="7" width="44" height="8" rx="2" stroke-width="2"/>
       <rect x="-22" y="19" width="22" height="5" rx="2" fill="#3282b8"/>
-      <text class="label" x="0" y="64">App</text>
+      <text class="label" x="0" y="62">App</text>
     </g>
   </g>
 </svg>
