@@ -1,8 +1,6 @@
-![Profile-banner](images/profile-banner.gif)
+![Jens Bender – Data Scientist · Machine Learning](images/header.png)
 
-# Hi there! I'm Jens
-
-## 👋 About Me
+## 🧑‍🔬 About Me
 PhD Researcher with 8+ years in advanced statistical modeling and experimental design (A/B testing), now focused on Data Science and Machine Learning. Builds automated, tested end-to-end ML solutions, from raw data to deployed web apps and APIs.
 
 
@@ -189,10 +187,6 @@ This project enables YouTube content creators to easily monitor and evaluate the
 
 **100 Days of Code: The Complete Python Pro Bootcamp** | Udemy | April 2022 – November 2022  
 *Skills: Python · OOP · Flask · Web Scraping (Beautiful Soup, Selenium) · APIs (Requests) · Automation*
-
-
-## ©️ Credits
-<sup><small>Profile banner GIF based on the video by [RDNE Stock project](https://www.pexels.com/video/business-analytics-presentation-7947451/) from Pexels</small></sup>
 
 
 <!-- MARKDOWN LINKS -->
