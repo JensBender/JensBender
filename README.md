@@ -15,12 +15,12 @@ PhD Researcher with 8+ years in advanced statistical modeling and experimental d
 | Machine Learning            | [![scikit-learn][scikit-learn-badge]][scikit-learn-url] [![XGBoost][XGBoost-badge]][XGBoost-url] [![SHAP][SHAP-badge]][SHAP-url] |
 | Deep Learning & NLP         | [![TensorFlow][TensorFlow-badge]][TensorFlow-url] [![OpenAI API][OpenAI-badge]][OpenAI-url] |
 | Visualization & BI          | [![Matplotlib][Matplotlib-badge]][Matplotlib-url] [![Seaborn][Seaborn-badge]][Seaborn-url] [![Plotly][Plotly-badge]][Plotly-url] [![Power BI][PowerBI-badge]][PowerBI-url] |
-| Model Deployment & APIs     | [![FastAPI][FastAPI-badge]][FastAPI-url] [![Pydantic][Pydantic-badge]][Pydantic-url] [![Flask][Flask-badge]][Flask-url] [![Gradio][Gradio-badge]][Gradio-url] [![Hugging Face][HuggingFace-badge]][HuggingFace-url] |
+| Model Deployment & APIs     | [![FastAPI][FastAPI-badge]][FastAPI-url] [![Pydantic][Pydantic-badge]][Pydantic-url] [![Flask][Flask-badge]][Flask-url] [![Gradio][Gradio-badge]][Gradio-url] |
 | MLOps                       | [![MLflow][MLflow-badge]][MLflow-url] [![DVC][DVC-badge]][DVC-url] |
 | Testing                     | [![pytest][Pytest-badge]][Pytest-url] [![Selenium][Selenium-badge]][Selenium-url] |
 | DevOps                      | [![Docker][Docker-badge]][Docker-url] [![GitHub Actions][GitHubActions-badge]][GitHubActions-url] [![Git][Git-badge]][Git-url] [![GitHub][GitHub-badge]][GitHub-url] |
 | Data Engineering & Big Data | [![Airflow][Airflow-badge]][Airflow-url] [![Spark][Spark-badge]][Spark-url] |
-| Cloud                       | [![AWS][AWS-badge]][AWS-url] |
+| Cloud & Hosting             | [![AWS][AWS-badge]][AWS-url] [![Hugging Face][HuggingFace-badge]][HuggingFace-url] |
 | Statistics                  | [![R][R-badge]][R-url] [![SPSS][SPSS-badge]][SPSS-url] |
 
 
@@ -189,14 +189,6 @@ This project enables YouTube content creators to easily monitor and evaluate the
 
 **100 Days of Code: The Complete Python Pro Bootcamp** | Udemy | April 2022 – November 2022  
 *Skills: Python · OOP · Flask · Web Scraping (Beautiful Soup, Selenium) · APIs (Requests) · Automation*
-
-
-## 👨‍💻 GitHub Statistics
-<p align="left">
-  <a href="https://github.com/JensBender">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=JensBender&layout=compact&theme=radical" alt="Top Languages" height="180px" />
-  </a>
-</p>
 
 
 ## ©️ Credits
