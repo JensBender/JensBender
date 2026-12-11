@@ -77,12 +77,12 @@ High cost profile: 69 years, arthritis
 
 ### [Project 2: Loan Default Prediction](https://github.com/JensBender/loan-default-prediction) 
 [![Python][Python-badge]][Python-url] [![Pandas][Pandas-badge]][Pandas-url] [![scikit-learn][scikit-learn-badge]][scikit-learn-url] [![FastAPI][FastAPI-badge]][FastAPI-url] [![pytest][Pytest-badge]][Pytest-url] [![Docker][Docker-badge]][Docker-url] [![Hugging Face][HuggingFace-badge]][HuggingFace-url]    
-Built an end-to-end machine learning solution for predicting loan defaults using customer application data, enabling financial institutions to make data-driven lending decisions and better manage credit risk. The project includes:
+Built an end-to-end machine learning solution that predicts loan defaults from customer application data to support credit risk assessment. The project includes:
 - **Data Preprocessing**: Engineered new features (e.g., job stability, city tier, state default rate), handled duplicates, data types, missing values, and outliers, scaled numerical features, and encoded categorical features.
 - **Exploratory Data Analysis**: Analyzed distributions and relationships using descriptive statistics, correlations, and visualizations.
 - **Modeling**: Trained and evaluated eight baseline models (e.g., Logistic Regression, Random Forest, XGBoost) and tuned hyperparameters. Selected a Random Forest Classifier with an optimized decision threshold, achieving an AUC-PR of 0.59, recall of 0.79, and precision of 0.51 for the default class on the hold-out test set. Visualized feature importances and showed model prediction examples.
 - **Deployment**: Served the full machine learning pipeline (preprocessing and model) as a web app using a FastAPI backend and Gradio frontend within a single Docker container, hosted on Hugging Face Spaces. Automated deployment via GitHub Actions to sync web app files to Hugging Face Spaces on every push.
-- **Testing**: Implemented comprehensive unit, integration, and end-to-end tests to validate individual components, their interactions, and entire user journeys.
+- **Testing**: Implemented unit, integration, and end-to-end tests to validate individual components, their interactions, and entire user journeys.
 
 **Model Pipeline:** [Hugging Face Hub](https://huggingface.co/JensBender/loan-default-prediction-pipeline)  
 **Web App:** [Hugging Face Spaces](https://huggingface.co/spaces/JensBender/loan-default-prediction-app)
@@ -95,15 +95,13 @@ Built an end-to-end machine learning solution for predicting loan defaults using
 
 ### [Project 3: YouTube ETL & Analytics](https://github.com/JensBender/youtube-channel-analytics)
 [![Python][Python-badge]][Python-url] [![MySQL][MySQL-badge]][MySQL-url] [![Airflow][Airflow-badge]][Airflow-url] [![Docker][Docker-badge]][Docker-url] [![AWS][AWS-badge]][AWS-url] [![Hugging Face][HuggingFace-badge]][HuggingFace-url] [![Power BI][PowerBI-badge]][PowerBI-url]  
-To empower YouTube content creators and marketers with actionable insights into their channel's performance, especially in comparison to related channels, I developed a comprehensive **ETL pipeline** and designed an interactive **Power BI report**. This project involved:
+Built an **ETL pipeline** and an interactive **Power BI dashboard** that compare the performance of three YouTube channels, including the sentiment of their comments.
 
-- **Data Extraction**: Utilized the YouTube API to gather extensive data from three selected channels, including videos and comments.
-- **Data Transformation**: Performed sentiment analysis on video comments via API requests to a RoBERTa sentiment analysis model, which I deployed using Gradio on a private Hugging Face Space.
-- **Data Loading**: Stored the transformed data in a MySQL database hosted on AWS.
-- **Automation**: Managed the ETL workflow using Apache Airflow, Docker, and AWS.
-- **Data Visualization**: Designed an interactive Power BI report to deliver insights into channel performance, featuring key metrics and comparative analysis. 
-
-This project enables YouTube content creators to easily monitor and evaluate their channel's performance relative to their peers, allowing for more informed decision-making and strategic planning.
+- **Data Extraction**: Used the YouTube API to collect video and comment data from three channels.
+- **Data Transformation**: Classified comment sentiment via API requests to a RoBERTa model, which I deployed with Gradio on a private Hugging Face Space.
+- **Data Loading**: Stored the transformed data in a MySQL database on AWS RDS.
+- **Automation**: Orchestrated the ETL workflow with Apache Airflow and Docker on AWS EC2.
+- **Data Visualization**: Built an interactive Power BI dashboard that compares the channels' engagement, uploads, and comment sentiment.
 
 <img src="images/etl_pipeline.svg" alt="YouTube ETL Pipeline">
 <details>
@@ -114,9 +112,9 @@ This project enables YouTube content creators to easily monitor and evaluate the
 ### [Project 4: Hate Speech Detection](https://github.com/JensBender/hate-speech-detection)
 [![Python][Python-badge]][Python-url] [![TensorFlow][TensorFlow-badge]][TensorFlow-url] [![scikit-learn][scikit-learn-badge]][scikit-learn-url] [![NumPy][NumPy-badge]][NumPy-url] [![Pandas][Pandas-badge]][Pandas-url] [![Matplotlib][Matplotlib-badge]][Matplotlib-url] [![Flask][Flask-badge]][Flask-url]  
 - **Motivation**: Develop a hate speech detector for social media comments. 
-- **Data**: Utilized the [ETHOS Hate Speech Detection Dataset](https://github.com/intelligence-csd-auth-gr/Ethos-Hate-Speech-Dataset).
-- **Models**: Trained and evaluated the performance of three deep learning models using TensorFlow and scikit-learn. The fine-tuned BERT model demonstrated superior performance (78.0% accuracy) compared to the SimpleRNN (66.3%) and LSTM (70.7%) models.  
-- **Deployment**: Prepared the fine-tuned BERT model for production by integrating it into a web application and an API endpoint using the Flask web framework.
+- **Data**: Used the [ETHOS Hate Speech Detection Dataset](https://github.com/intelligence-csd-auth-gr/Ethos-Hate-Speech-Dataset).
+- **Models**: Trained and evaluated the performance of three deep learning models using TensorFlow and scikit-learn. The fine-tuned BERT model achieved the highest accuracy (78.0%), compared with SimpleRNN (66.3%) and LSTM (70.7%).  
+- **Deployment**: Integrated the fine-tuned BERT model into a Flask web application and API endpoint.
 
 | Fine-tuned BERT: Confusion Matrix | Model Deployment | 
 | ------------------ | ------------------ | 
