@@ -126,9 +126,9 @@ This project enables YouTube content creators to easily monitor and evaluate the
 
 
 ### More Projects
-- **[Rental Price Prediction](https://github.com/JensBender/rental-price-prediction):** Predicting Singapore rental prices using XGBoost. Includes web scraping of properties, feature engineering via Google Maps API, and a Dockerized Flask application for deployment.
-- **[Machine Learning Template](https://github.com/JensBender/machine-learning-template):** A versatile, ready-to-use machine learning template for tabular data. Streamlines EDA, data preprocessing, and modeling for regression and classification.
-- **[ChatGPT Cover Letter Generator](https://github.com/JensBender/chatgpt-cover-letter-generator):** LLM-driven cover letter generator. Transforms job postings into tailored applications using the OpenAI API and Web Scraping.
+- **[Rental Price Prediction](https://github.com/JensBender/rental-price-prediction):** Predicts Singapore rental prices with XGBoost. Includes web scraping of property listings, feature engineering via the Google Maps API, and deployment as a Dockerized Flask app.
+- **[Machine Learning Template](https://github.com/JensBender/machine-learning-template):** Reusable machine learning template for tabular data. Covers EDA, data preprocessing, and modeling for regression and classification tasks, from linear models to XGBoost.
+- **[ChatGPT Cover Letter Generator](https://github.com/JensBender/chatgpt-cover-letter-generator):** Generates a cover letter tailored to a job posting. Extracts key information via web scraping, then drafts and refines the letter with the OpenAI API.
 
 
 ## 🏅 Certificates & Courses
