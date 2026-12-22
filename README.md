@@ -1,25 +1,24 @@
-![Jens Bender – Data Scientist · Machine Learning](images/header.png)
+![Jens Bender – Data Science · Machine Learning](images/header.png)
 
 ## 🧑‍🔬 About Me
-PhD Researcher with 8+ years in advanced statistical modeling and experimental design (A/B testing), now focused on Data Science and Machine Learning. Builds automated, tested end-to-end ML solutions, from raw data to deployed web apps and APIs.
+I build end-to-end ML solutions in Python, from raw data through model training and evaluation to tested, deployed web apps and APIs. I have a PhD in psychology and 8+ years of research experience in statistical modeling, experimental design, and data analysis.
 
 
 ## 🛠️ Skills
 
-| Category                    | Skill    |
-| --------------------------- | -------- |
-| Programming & Databases     | [![Python][Python-badge]][Python-url] [![MySQL][MySQL-badge]][MySQL-url] |
-| Data Analysis               | [![Pandas][Pandas-badge]][Pandas-url] [![NumPy][NumPy-badge]][NumPy-url] |
-| Machine Learning            | [![scikit-learn][scikit-learn-badge]][scikit-learn-url] [![XGBoost][XGBoost-badge]][XGBoost-url] [![SHAP][SHAP-badge]][SHAP-url] |
-| Deep Learning & NLP         | [![TensorFlow][TensorFlow-badge]][TensorFlow-url] [![OpenAI API][OpenAI-badge]][OpenAI-url] |
-| Visualization & BI          | [![Matplotlib][Matplotlib-badge]][Matplotlib-url] [![Seaborn][Seaborn-badge]][Seaborn-url] [![Plotly][Plotly-badge]][Plotly-url] [![Power BI][PowerBI-badge]][PowerBI-url] |
-| Model Deployment & APIs     | [![FastAPI][FastAPI-badge]][FastAPI-url] [![Pydantic][Pydantic-badge]][Pydantic-url] [![Flask][Flask-badge]][Flask-url] [![Gradio][Gradio-badge]][Gradio-url] |
-| MLOps                       | [![MLflow][MLflow-badge]][MLflow-url] [![DVC][DVC-badge]][DVC-url] |
-| Testing                     | [![pytest][Pytest-badge]][Pytest-url] [![Selenium][Selenium-badge]][Selenium-url] |
-| DevOps                      | [![Docker][Docker-badge]][Docker-url] [![GitHub Actions][GitHubActions-badge]][GitHubActions-url] [![Git][Git-badge]][Git-url] [![GitHub][GitHub-badge]][GitHub-url] |
-| Data Engineering & Big Data | [![Airflow][Airflow-badge]][Airflow-url] [![Spark][Spark-badge]][Spark-url] |
-| Cloud & Hosting             | [![AWS][AWS-badge]][AWS-url] [![Hugging Face][HuggingFace-badge]][HuggingFace-url] |
-| Statistics                  | [![R][R-badge]][R-url] [![SPSS][SPSS-badge]][SPSS-url] |
+| Category                | Skills |
+| ----------------------- | ------ |
+| Programming & Databases | [![Python][Python-badge]][Python-url] [![MySQL][MySQL-badge]][MySQL-url] |
+| Data Analysis           | [![Pandas][Pandas-badge]][Pandas-url] [![NumPy][NumPy-badge]][NumPy-url] |
+| Visualization & BI      | [![Matplotlib][Matplotlib-badge]][Matplotlib-url] [![Seaborn][Seaborn-badge]][Seaborn-url] [![Power BI][PowerBI-badge]][PowerBI-url] |
+| Machine & Deep Learning | [![scikit-learn][scikit-learn-badge]][scikit-learn-url] [![XGBoost][XGBoost-badge]][XGBoost-url] [![TensorFlow][TensorFlow-badge]][TensorFlow-url] [![SHAP][SHAP-badge]][SHAP-url] |
+| Model Deployment & APIs | [![FastAPI][FastAPI-badge]][FastAPI-url] [![Pydantic][Pydantic-badge]][Pydantic-url] [![Gradio][Gradio-badge]][Gradio-url] [![Flask][Flask-badge]][Flask-url] |
+| Testing                 | [![pytest][Pytest-badge]][Pytest-url] [![Selenium][Selenium-badge]][Selenium-url] |
+| DevOps                  | [![Git][Git-badge]][Git-url] [![Docker][Docker-badge]][Docker-url] [![GitHub Actions][GitHubActions-badge]][GitHubActions-url] |
+| MLOps                   | [![MLflow][MLflow-badge]][MLflow-url] [![DVC][DVC-badge]][DVC-url] |
+| Cloud & Hosting         | [![AWS][AWS-badge]][AWS-url] [![Hugging Face][HuggingFace-badge]][HuggingFace-url] |
+| Data Engineering        | [![Airflow][Airflow-badge]][Airflow-url] [![Spark][Spark-badge]][Spark-url] |
+| Statistics              | [![R][R-badge]][R-url] [![SPSS][SPSS-badge]][SPSS-url] |
 
 
 ## 💻 Portfolio
@@ -27,7 +26,7 @@ PhD Researcher with 8+ years in advanced statistical modeling and experimental d
 ### [Project 1: Medical Cost Planner](https://github.com/JensBender/medical-cost-prediction)
 [![Python][Python-badge]][Python-url] [![scikit-learn][scikit-learn-badge]][scikit-learn-url] [![XGBoost][XGBoost-badge]][XGBoost-url] [![SHAP][SHAP-badge]][SHAP-url] [![DVC][DVC-badge]][DVC-url] [![MLflow][MLflow-badge]][MLflow-url]
 
-**Active Development:** Model training and evaluation are complete. The web app and API are next.
+**Active Development:** Model training and evaluation are complete. Currently building the web app and API.
 
 Machine learning project to help U.S. adults plan for annual out-of-pocket healthcare costs using accessible demographic and health information. Trained on MEPS 2023 survey data, **XGBoost quantile regression** was selected as the final MVP model. It provides a **plan-around estimate, typical range, and safety cushion** to help users budget for uncertain costs.
 
@@ -76,7 +75,7 @@ High cost profile: 69 years, arthritis
 
 
 ### [Project 2: Loan Default Prediction](https://github.com/JensBender/loan-default-prediction) 
-[![Python][Python-badge]][Python-url] [![Pandas][Pandas-badge]][Pandas-url] [![scikit-learn][scikit-learn-badge]][scikit-learn-url] [![FastAPI][FastAPI-badge]][FastAPI-url] [![pytest][Pytest-badge]][Pytest-url] [![Docker][Docker-badge]][Docker-url] [![Hugging Face][HuggingFace-badge]][HuggingFace-url]    
+[![Python][Python-badge]][Python-url] [![scikit-learn][scikit-learn-badge]][scikit-learn-url] [![FastAPI][FastAPI-badge]][FastAPI-url] [![pytest][Pytest-badge]][Pytest-url] [![Docker][Docker-badge]][Docker-url] [![GitHub Actions][GitHubActions-badge]][GitHubActions-url] [![Hugging Face][HuggingFace-badge]][HuggingFace-url]    
 Built an end-to-end machine learning solution that predicts loan defaults from customer application data to support credit risk assessment. The project includes:
 - **Data Preprocessing**: Engineered new features (e.g., job stability, city tier, state default rate), handled duplicates, data types, missing values, and outliers, scaled numerical features, and encoded categorical features.
 - **Exploratory Data Analysis**: Analyzed distributions and relationships using descriptive statistics, correlations, and visualizations.
@@ -110,7 +109,7 @@ Built an **ETL pipeline** and an interactive **Power BI dashboard** that compare
 </details>
 
 ### [Project 4: Hate Speech Detection](https://github.com/JensBender/hate-speech-detection)
-[![Python][Python-badge]][Python-url] [![TensorFlow][TensorFlow-badge]][TensorFlow-url] [![scikit-learn][scikit-learn-badge]][scikit-learn-url] [![NumPy][NumPy-badge]][NumPy-url] [![Pandas][Pandas-badge]][Pandas-url] [![Matplotlib][Matplotlib-badge]][Matplotlib-url] [![Flask][Flask-badge]][Flask-url]  
+[![Python][Python-badge]][Python-url] [![TensorFlow][TensorFlow-badge]][TensorFlow-url] [![scikit-learn][scikit-learn-badge]][scikit-learn-url] [![Flask][Flask-badge]][Flask-url]  
 - **Motivation**: Develop a hate speech detector for social media comments. 
 - **Data**: Used the [ETHOS Hate Speech Detection Dataset](https://github.com/intelligence-csd-auth-gr/Ethos-Hate-Speech-Dataset).
 - **Models**: Trained and evaluated the performance of three deep learning models using TensorFlow and scikit-learn. The fine-tuned BERT model achieved the highest accuracy (78.0%), compared with SimpleRNN (66.3%) and LSTM (70.7%).  
@@ -192,8 +191,6 @@ Built an **ETL pipeline** and an interactive **Power BI dashboard** that compare
 [Airflow-url]: https://airflow.apache.org/
 [AWS-badge]: https://img.shields.io/badge/AWS-%23FF9900?style=for-the-badge&logo=amazonaws&logoColor=white
 [AWS-url]: https://aws.amazon.com/
-[OpenAI-badge]: https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge
-[OpenAI-url]: https://platform.openai.com/
 [Docker-badge]: https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white
 [Docker-url]: https://www.docker.com/
 [DVC-badge]: https://img.shields.io/badge/DVC-13ADC7?style=for-the-badge&logo=dvc&logoColor=white
@@ -204,8 +201,6 @@ Built an **ETL pipeline** and an interactive **Power BI dashboard** that compare
 [Flask-url]: https://flask.palletsprojects.com/en/2.3.x/
 [Git-badge]: https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white
 [Git-url]: https://git-scm.com/
-[GitHub-badge]: https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white
-[GitHub-url]: https://github.com/
 [GitHubActions-badge]: https://img.shields.io/badge/github%20actions-%236E5494.svg?style=for-the-badge&logo=githubactions&logoColor=white
 [GitHubActions-url]: https://github.com/features/actions
 [Gradio-badge]: https://img.shields.io/badge/Gradio-fc7404?style=for-the-badge&logo=gradio&logoColor=white
@@ -224,8 +219,6 @@ Built an **ETL pipeline** and an interactive **Power BI dashboard** that compare
 [Pandas-url]: https://pandas.pydata.org/
 [PowerBI-badge]: https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iNjMwcHgiIGhlaWdodD0iNjMwcHgiIHZpZXdCb3g9IjAgMCA2MzAgNjMwIiB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiPgogICAgPCEtLSBHZW5lcmF0b3I6IFNrZXRjaCA1My4yICg3MjY0MykgLSBodHRwczovL3NrZXRjaGFwcC5jb20gLS0+CiAgICA8dGl0bGU+UEJJIExvZ288L3RpdGxlPgogICAgPGRlc2M+Q3JlYXRlZCB3aXRoIFNrZXRjaC48L2Rlc2M+CiAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbnQgeDE9IjUwJSIgeTE9IjAlIiB4Mj0iNTAlIiB5Mj0iMTAwJSIgaWQ9ImxpbmVhckdyYWRpZW50LTEiPgogICAgICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjRUJCQjE0IiBvZmZzZXQ9IjAlIj48L3N0b3A+CiAgICAgICAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiNCMjU0MDAiIG9mZnNldD0iMTAwJSI+PC9zdG9wPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgICAgPGxpbmVhckdyYWRpZW50IHgxPSI1MCUiIHkxPSIwJSIgeDI9IjUwJSIgeTI9IjEwMCUiIGlkPSJsaW5lYXJHcmFkaWVudC0yIj4KICAgICAgICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iI0Y5RTU4MyIgb2Zmc2V0PSIwJSI+PC9zdG9wPgogICAgICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjREU5ODAwIiBvZmZzZXQ9IjEwMCUiPjwvc3RvcD4KICAgICAgICA8L2xpbmVhckdyYWRpZW50PgogICAgICAgIDxwYXRoIGQ9Ik0zNDYsNjA0IEwzNDYsNjMwIEwzMjAsNjMwIEwxNTMsNjMwIEMxMzguNjQwNTk3LDYzMCAxMjcsNjE4LjM1OTQwMyAxMjcsNjA0IEwxMjcsMTgzIEMxMjcsMTY4LjY0MDU5NyAxMzguNjQwNTk3LDE1NyAxNTMsMTU3IEwzMjAsMTU3IEMzMzQuMzU5NDAzLDE1NyAzNDYsMTY4LjY0MDU5NyAzNDYsMTgzIEwzNDYsNjA0IFoiIGlkPSJwYXRoLTMiPjwvcGF0aD4KICAgICAgICA8ZmlsdGVyIHg9Ii05LjElIiB5PSItNi4zJSIgd2lkdGg9IjEzNi41JSIgaGVpZ2h0PSIxMTYuOSUiIGZpbHRlclVuaXRzPSJvYmplY3RCb3VuZGluZ0JveCIgaWQ9ImZpbHRlci00Ij4KICAgICAgICAgICAgPGZlT2Zmc2V0IGR4PSIyMCIgZHk9IjEwIiBpbj0iU291cmNlQWxwaGEiIHJlc3VsdD0ic2hhZG93T2Zmc2V0T3V0ZXIxIj48L2ZlT2Zmc2V0PgogICAgICAgICAgICA8ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIxMCIgaW49InNoYWRvd09mZnNldE91dGVyMSIgcmVzdWx0PSJzaGFkb3dCbHVyT3V0ZXIxIj48L2ZlR2F1c3NpYW5CbHVyPgogICAgICAgICAgICA8ZmVDb2xvck1hdHJpeCB2YWx1ZXM9IjAgMCAwIDAgMCAgIDAgMCAwIDAgMCAgIDAgMCAwIDAgMCAgMCAwIDAgMC4wNTMwMjExOTc2IDAiIHR5cGU9Im1hdHJpeCIgaW49InNoYWRvd0JsdXJPdXRlcjEiPjwvZmVDb2xvck1hdHJpeD4KICAgICAgICA8L2ZpbHRlcj4KICAgICAgICA8bGluZWFyR3JhZGllbnQgeDE9IjUwJSIgeTE9IjAlIiB4Mj0iNTAlIiB5Mj0iMTAwJSIgaWQ9ImxpbmVhckdyYWRpZW50LTUiPgogICAgICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjRjlFNjhCIiBvZmZzZXQ9IjAlIj48L3N0b3A+CiAgICAgICAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiNGM0NEMzIiIG9mZnNldD0iMTAwJSI+PC9zdG9wPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8L2RlZnM+CiAgICA8ZyBpZD0iUEJJLUxvZ28iIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPgogICAgICAgIDxnIGlkPSJHcm91cCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzcuNTAwMDAwLCAwLjAwMDAwMCkiPgogICAgICAgICAgICA8cmVjdCBpZD0iUmVjdGFuZ2xlIiBmaWxsPSJ1cmwoI2xpbmVhckdyYWRpZW50LTEpIiB4PSIyNTYiIHk9IjAiIHdpZHRoPSIyMTkiIGhlaWdodD0iNjMwIiByeD0iMjYiPjwvcmVjdD4KICAgICAgICAgICAgPGcgaWQ9IkNvbWJpbmVkLVNoYXBlIj4KICAgICAgICAgICAgICAgIDx1c2UgZmlsbD0iYmxhY2siIGZpbGwtb3BhY2l0eT0iMSIgZmlsdGVyPSJ1cmwoI2ZpbHRlci00KSIgeGxpbms6aHJlZj0iI3BhdGgtMyI+PC91c2U+CiAgICAgICAgICAgICAgICA8dXNlIGZpbGw9InVybCgjbGluZWFyR3JhZGllbnQtMikiIGZpbGwtcnVsZT0iZXZlbm9kZCIgeGxpbms6aHJlZj0iI3BhdGgtMyI+PC91c2U+CiAgICAgICAgICAgIDwvZz4KICAgICAgICAgICAgPHBhdGggZD0iTTIxOSw2MDQgTDIxOSw2MzAgTDE5Myw2MzAgTDI2LDYzMCBDMTEuNjQwNTk2NSw2MzAgMS43NTg1MTk3NWUtMTUsNjE4LjM1OTQwMyAwLDYwNCBMMCwzNDEgQy0xLjc1ODUxOTc1ZS0xNSwzMjYuNjQwNTk3IDExLjY0MDU5NjUsMzE1IDI2LDMxNSBMMTkzLDMxNSBDMjA3LjM1OTQwMywzMTUgMjE5LDMyNi42NDA1OTcgMjE5LDM0MSBMMjE5LDYwNCBaIiBpZD0iQ29tYmluZWQtU2hhcGUiIGZpbGw9InVybCgjbGluZWFyR3JhZGllbnQtNSkiPjwvcGF0aD4KICAgICAgICA8L2c+CiAgICA8L2c+Cjwvc3ZnPg==
 [PowerBI-url]: https://powerbi.microsoft.com/en-us/
-[Plotly-badge]: https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white
-[Plotly-url]: https://plotly.com/python/
 [Pydantic-badge]: https://img.shields.io/badge/Pydantic-3776AB?style=for-the-badge&logo=pydantic&logoColor=white
 [Pydantic-url]: https://docs.pydantic.dev/
 [Python-badge]: https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54
